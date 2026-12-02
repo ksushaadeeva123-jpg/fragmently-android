@@ -23,8 +23,8 @@
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="fragmently.ru"
-    android:versionCode="29"
-    android:versionName="30" >
+    android:versionCode="40"
+    android:versionName="40" >
 
     <uses-sdk
         android:minSdkVersion="25"

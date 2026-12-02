@@ -19,8 +19,8 @@
     "path": "C:\\Users\\ksush\\Downloads\\fragmently-new-upload.keystore",
     "alias": "fragmently.ru"
   },
-  "appVersionName": "30",
-  "appVersionCode": 29,
+  "appVersionName": "40",
+  "appVersionCode": 40,
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://fragmently.ru/manifest.json",
@@ -49,5 +49,5 @@
   "fileHandlers": [],
   "launchHandlerClientMode": "",
   "displayOverride": [],
-  "appVersion": "30"
+  "appVersion": "40"
 }

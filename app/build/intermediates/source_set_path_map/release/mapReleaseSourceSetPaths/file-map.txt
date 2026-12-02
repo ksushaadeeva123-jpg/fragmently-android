@@ -19,10 +19,10 @@ fragmently.ru.app-jetified-androidbrowserhelper-2.6.2-17 C:\Users\ksush\.gradle\
 fragmently.ru.app-browser-1.9.0-alpha04-18 C:\Users\ksush\.gradle\caches\8.11.1\transforms\be57bd43967b699c12a0f6b8bd2f21c6\transformed\browser-1.9.0-alpha04\res
 fragmently.ru.app-jetified-annotation-experimental-1.4.1-19 C:\Users\ksush\.gradle\caches\8.11.1\transforms\c92b03782176e9e243ed195a74197a33\transformed\jetified-annotation-experimental-1.4.1\res
 fragmently.ru.app-jetified-core-ktx-1.13.0-20 C:\Users\ksush\.gradle\caches\8.11.1\transforms\d4b4a50b77f462c1bb285b19a0eac3ab\transformed\jetified-core-ktx-1.13.0\res
-fragmently.ru.app-pngs-21 C:\Users\ksush\Downloads\fragmently\app\build\generated\res\pngs\release
-fragmently.ru.app-resValues-22 C:\Users\ksush\Downloads\fragmently\app\build\generated\res\resValues\release
-fragmently.ru.app-packageReleaseResources-23 C:\Users\ksush\Downloads\fragmently\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
-fragmently.ru.app-packageReleaseResources-24 C:\Users\ksush\Downloads\fragmently\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
-fragmently.ru.app-release-25 C:\Users\ksush\Downloads\fragmently\app\build\intermediates\merged_res\release\mergeReleaseResources
-fragmently.ru.app-main-26 C:\Users\ksush\Downloads\fragmently\app\src\main\res
-fragmently.ru.app-release-27 C:\Users\ksush\Downloads\fragmently\app\src\release\res
+fragmently.ru.app-pngs-21 C:\Users\ksush\Downloads\fragmently-apk\app\build\generated\res\pngs\release
+fragmently.ru.app-resValues-22 C:\Users\ksush\Downloads\fragmently-apk\app\build\generated\res\resValues\release
+fragmently.ru.app-packageReleaseResources-23 C:\Users\ksush\Downloads\fragmently-apk\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+fragmently.ru.app-packageReleaseResources-24 C:\Users\ksush\Downloads\fragmently-apk\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+fragmently.ru.app-release-25 C:\Users\ksush\Downloads\fragmently-apk\app\build\intermediates\merged_res\release\mergeReleaseResources
+fragmently.ru.app-main-26 C:\Users\ksush\Downloads\fragmently-apk\app\src\main\res
+fragmently.ru.app-release-27 C:\Users\ksush\Downloads\fragmently-apk\app\src\release\res
